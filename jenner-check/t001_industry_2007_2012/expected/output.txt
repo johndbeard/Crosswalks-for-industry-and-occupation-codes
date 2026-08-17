@@ -1,0 +1,18 @@
+                                   2007 -> 2012 industry code crosswalk (sample data)
+
+PersonID  Census2007IndustryCode_1       randnum  Census2012IndustryCode                                  Census2012IndustryTitle
+       1                       170  0.5508432614                     180  Crop production
+       3                       170   0.428704781                     180  Crop production
+       7                       170  0.0784150993                     180  Crop production
+      10                       170  0.9560869103                     180  Crop production
+       2                       490  0.2907928454                     570  Support activities for agriculture and forestry
+       5                       490  0.8577074255                     570  Support activities for agriculture and forestry
+       9                       490  0.5548598303                     570  Support activities for agriculture and forestry
+       4                      8770  0.4379784286                    8680  Legal services
+       6                      8770  0.4976169321                    8680  Legal services
+       8                      8770  0.0492046756                    8680  Legal services
+      11                      8770  0.1277117544                    8680  Legal services
+      12                      8770  0.2805417154                    8680  Legal services
+      13                      8770  0.3483388316                    8680  Legal services
+      14                      8770  0.5579329616                    8590  Accounting, tax prep, bookkeeping, and payroll services
+

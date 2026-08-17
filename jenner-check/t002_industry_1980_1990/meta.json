@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_industry_1980_1990",
+  "source_file": "Epidemiology-Crosswalks-SDC-SAS-082821.sas",
+  "source_blob_sha": "56532c0d54e03af5d6c8d14628860ef54b82637d",
+  "source_commit": "97429cb61e043e7cfbdc1ceda339f04bd4c0dbc5",
+  "notes": "Adapted from the '1980 industry codes to 1990 industry codes' block (lines ~1-117 of the author's script) -- the most complex redistribution ladder in the repo, splitting one source code across up to seven target codes. streaminit/rand('Uniform') draw (seed 143753), both PROC SORTs, the MERGE BY, and the full seven-way nested IF/ELSE bounds ladder are copied unmodified. The two PROC IMPORT DBMS=EXCEL steps against hardcoded C:\\Desktop\\Data\\ paths are replaced with inline DATALINES: a 10-row person dataset (codes 10 and 30) and a 2-row horizontal crosswalk table giving code 10 a single target and code 30 the full seven-way split from the author's own eTable 2 pattern (SIC-style forestry/fishing/mining industry titles). Five of the seven redistribution buckets fire across the sample; all six boundary comparisons in the ladder are exercised."
+}

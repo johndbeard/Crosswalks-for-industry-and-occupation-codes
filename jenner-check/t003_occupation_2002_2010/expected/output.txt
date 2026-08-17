@@ -1,0 +1,14 @@
+                      2002 -> 2010 occupation code crosswalk (sample data, six-way redistribution)
+
+PersonID  Census2002OccupationCode_1       randnum  Census2010OccupationCode        Census2010OccupationTitle
+       1                          20  0.8270024798                       200  Chief executives
+       3                          20  0.1010164388                       200  Chief executives
+       2                          40  0.5704188973                        50  Marketing managers
+       4                          40  0.5520066668                        50  Marketing managers
+       5                          40  0.9076031698                       100  Public relations managers
+       6                          40  0.9906736174                       100  Public relations managers
+       7                          40  0.7636889155                        60  Sales managers
+       8                          40  0.2100987421                        20  General and operations managers
+       9                          40  0.3278810709                        20  General and operations managers
+      10                          40  0.2550330049                        20  General and operations managers
+

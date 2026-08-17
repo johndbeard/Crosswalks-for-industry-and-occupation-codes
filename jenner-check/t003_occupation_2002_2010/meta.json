@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_occupation_2002_2010",
+  "source_file": "Epidemiology-Crosswalks-SDC-SAS-082821.sas",
+  "source_blob_sha": "56532c0d54e03af5d6c8d14628860ef54b82637d",
+  "source_commit": "97429cb61e043e7cfbdc1ceda339f04bd4c0dbc5",
+  "notes": "Adapted from the '2002 occupation codes to 2010 occupation codes' block (lines ~2538-2683 of the author's script) -- the occupation-domain counterpart to the industry crosswalks, redistributing one source code across up to six 2010 occupation codes. streaminit/rand('Uniform') draw (seed 694483), both PROC SORTs, the MERGE BY, and the full six-way nested IF/ELSE bounds ladder are copied unmodified. The two PROC IMPORT DBMS=EXCEL steps against hardcoded C:\\Desktop\\Data\\ paths are replaced with inline DATALINES: a 10-row person dataset (codes 20 and 40) and a 2-row horizontal crosswalk table giving code 20 a single target and code 40 the full six-way split from the author's own eTable 20 pattern (management-occupation titles). Four of the six redistribution buckets fire across the sample; all five boundary comparisons in the ladder are exercised."
+}
