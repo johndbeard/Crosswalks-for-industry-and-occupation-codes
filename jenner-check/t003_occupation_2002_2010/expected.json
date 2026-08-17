@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T09:48:00Z",
+  "_captured_run_id": "r_3881b07e26b046f6b456d4ff753b52eb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote USER.dataset_1 (10 rows, 2 columns).",
+    "NOTE: Wrote USER.Crosswalk_Occ_2002_2010_1 (2 rows, 28 columns).",
+    "NOTE: Wrote USER.dataset_3 (10 rows, 32 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

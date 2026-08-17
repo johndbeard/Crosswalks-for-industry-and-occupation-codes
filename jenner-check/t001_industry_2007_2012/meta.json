@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_industry_2007_2012",
+  "source_file": "Epidemiology-Crosswalks-SDC-SAS-082821.sas",
+  "source_blob_sha": "56532c0d54e03af5d6c8d14628860ef54b82637d",
+  "source_commit": "97429cb61e043e7cfbdc1ceda339f04bd4c0dbc5",
+  "notes": "Adapted from the '2007 industry codes to 2012 industry codes' block (lines ~891-956 of the author's script): streaminit/rand('Uniform') draw, PROC SORT x2, and the nested-bounds MERGE/redistribution logic are copied unmodified (seed 984769 preserved). The two PROC IMPORT DBMS=EXCEL steps against hardcoded C:\\Desktop\\Data\\ paths are replaced with inline DATALINES mock data matching the same column shapes (a 14-row person dataset with codes 170/490/8770, and a 3-row horizontal crosswalk table for those codes drawn from the author's own eTable 10 pattern). Both redistribution branches (single-target and dual-target with bounds split) are exercised by the sample."
+}

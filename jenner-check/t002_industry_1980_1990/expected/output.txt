@@ -1,0 +1,14 @@
+                      1980 -> 1990 industry code crosswalk (sample data, seven-way redistribution)
+
+PersonID  Census1980IndustryCode_1       randnum  Census1990IndustryCode        Census1990IndustryTitle
+       1                        10   0.771810864                     100  Crop production
+       3                        10  0.3089745839                     100  Crop production
+       2                        30   0.893419456                     130  Support activities for mining
+       4                        30  0.2354852353                     111  Logging
+       5                        30  0.7879058456                     122  Agricultural services
+       6                        30  0.4685380734                     120  Fishing
+       7                        30  0.4829915263                     120  Fishing
+       8                        30  0.1042902011                     110  Forestry
+       9                        30  0.1608308486                     111  Logging
+      10                        30   0.223254255                     111  Logging
+
